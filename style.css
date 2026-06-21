@@ -1,0 +1,115 @@
+*,*::before,*::after{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'poppins','sans-serif';
+}
+.wrapper{
+width: 100vw;
+height: 100vh;
+background-image:url(image/gradient-bg.jpg) ;
+background-size: cover;
+background-position: center;    
+display: grid;
+
+place-items: center;
+}
+.game-info{
+    color: white;
+    position: absolute;
+    top: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(255,255,255,0.15);
+    border-radius: 1rem;
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 0.5rem 3rem;
+    text-align: center;
+}
+.tic-tac-toe{
+    width: 90%;
+    max-width: 20rem;
+    background-color:rgba(255,255,255,0.15);
+    border-radius: 1rem;
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    aspect-ratio: 1/1;
+}
+
+.box{
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1/1;
+    font-size: 3rem;
+    color: white;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    align-items: center;
+}
+.box1,.box2,.box4,.box5{
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+
+}
+.box7,.box8,.box2{
+    border-right: 2px solid white;
+}
+.box2,.box3,.box6{
+    border-bottom: 2px solid white;
+}
+.btn{
+    position:absolute;
+    color: white;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(255,255,255,0.15);
+    border-radius: 1rem;
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 0.5rem 2rem;
+    cursor: pointer;
+    display: none;
+}
+.btn.active{
+    display: flex;
+}
+.win{
+    background-color: rgba(0,255,0,0.3);
+}
+.linkks{
+    position: absolute;
+    bottom: 3rem;
+    right: 2rem;
+    background-color: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+}
+.fadded{
+    color: rgba(255,255,255,0.7);
+    font-size: 1rem;
+}
+.link{
+    display: flex;
+    gap: 0.75rem;
+}
+.link a{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+.link a i{
+    font-size: 1.6rem;
+    color: white;
+}
+.link a:hover i{
+    color: rgba(255,255,255,0.7);
+}
